@@ -1,0 +1,124 @@
+.wrapper {
+    margin-bottom: 50px;
+
+    &:global(.swiper) {
+        :global(.swiper-button-next) {
+            background-color: rgb(255 255 255/ 60%);
+            border-radius: 50%;
+            box-shadow: unset;
+            padding: 15px;
+            transform: translate(0, -50%);
+            margin: 0;
+
+            &::after {
+                background: url("../../public/img/chevron-right.png") no-repeat center;
+                background-size: contain;
+            }
+
+            &::before {
+                content: "";
+                bottom: 0;
+                display: block;
+                right: 0;
+                width: 100px;
+                pointer-events: none;
+                position: absolute;
+                top: 0;
+                transition: opacity .2s ease-in-out;
+                z-index: 1;
+                opacity: 1;
+
+            }
+        }
+
+        :global(.swiper-button-prev) {
+            background-color: rgb(255 255 255/ 60%);
+            padding: 15px;
+            transform: translate(0, -50%);
+            margin: 0;
+            border-radius: 50%;
+
+            &::after {
+                background: url("../../public/img/chevron-left.png") no-repeat center;
+                background-size: contain;
+            }
+        }
+
+        :global(.swiper-button-disabled) {
+            display: none !important;
+        }
+
+        &:global(.swiper-rtl) {
+            :global(.swiper-button-next) {
+                &::after {
+                    background: url('../../public/img/chevron-left.png') no-repeat center;
+                    background-size: contain;
+
+                }
+
+            }
+
+            :global(.swiper-button-prev) {
+                &::after {
+                    background: url('../../public/img/chevron-right.png') no-repeat center;
+                    background-size: contain;
+
+                }
+            }
+        }
+
+    }
+
+    .categorySlide {
+        max-width: fit-content;
+        margin-right: 35px;
+
+        .categoryBtn {
+            width: auto;
+            margin: 0;
+            border-radius: 30px;
+            padding: 15px 40px;
+            background: var(--cyan);
+            border: none;
+            color: white;
+            min-width: max-content;
+            box-shadow: unset;
+
+            &.active {
+                background: var(--yellow);
+                color: white;
+            }
+
+
+        }
+
+        @media(max-width: 425px) {
+            margin-right: 25px;
+        }
+
+    }
+}
+
+.prevEl {
+    span {
+        display: inline-block;
+        margin: 0 20px;
+        background-color: rgb(255 255 255/ 60%);
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        background: url("../../public/img/chevron-left.png") no-repeat center;
+        background-size: contain;
+    }
+}
+
+.nextEl {
+    display: inline-block;
+
+    background-color: rgb(255 255 255/ 60%);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: url("../../public/img/chevron-right.png") no-repeat center;
+    background-size: contain;
+}

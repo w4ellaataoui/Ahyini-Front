@@ -1,0 +1,196 @@
+.wrapper {
+  padding: 6rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+  @media (min-width: 992px) {
+    padding: 10rem 0;
+  }
+  > a {
+    text-decoration: none;
+    display: block;
+    margin: auto;
+    width: 20%;
+    min-width: fit-content;
+
+    :global(.btn) {
+      width: 100%;
+    }
+  }
+
+  .quizCategories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    a {
+      text-decoration: none;
+    }
+
+    .category {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+
+      .categoryImg {
+        position: relative;
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        transition: all 0.3s ease-in-out;
+
+        > span {
+          border-radius: 50%;
+        }
+      }
+
+      p {
+        position: relative;
+        text-align: center;
+        line-height: 1;
+        margin: 10px;
+        padding: 20px 55px;
+        color: white;
+        text-transform: capitalize;
+        font-size: 1.5rem;
+        border-radius: 36px;
+        background: var(--cyan);
+        box-shadow: 0px 20px 40px rgba(22, 213, 194, 0.22);
+        background: linear-gradient(136deg, #70ffd4 0.01%, #04deaa 100%);
+        box-shadow: 0px 25px 41px -14px rgba(4, 222, 170, 0.38);
+      }
+
+      &:hover {
+        .categoryImg {
+          transform: translateY(-20px);
+        }
+      }
+    }
+  }
+}
+
+.cardAndElements {
+  position: relative;
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    border-radius: 60px;
+    padding: 6rem 4rem;
+    border: 1px solid rgba(255, 255, 255, 0.88);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.45) 0%,
+        rgba(255, 255, 255, 0.34) 99.99%,
+        rgba(255, 255, 255, 0.23) 100%
+      ),
+      rgba(185, 253, 230, 0);
+    backdrop-filter: blur(11.5px);
+    &.coloring {
+      position: relative;
+      &:before {
+        content: "";
+        height: 120px;
+        width: 120px;
+        position: absolute;
+        right: 5%;
+        top: 2rem;
+        background: url("../public/img/coloriage.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        z-index: 0;
+        @media (max-width: 991px) {
+          transform: scale(0.6);
+        }
+      }
+    }
+  }
+  .element {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+    position: absolute;
+    background: url("../public/img/doodle.png");
+    background-repeat: no-repeat;
+    z-index: 0;
+    @media (max-width: 991px) {
+      transform: scale(0.6);
+    }
+  }
+  .element1 {
+    left: -50px;
+    top: -50px;
+  }
+
+  .element3 {
+    left: -5%;
+    bottom: 3%;
+    transform: scale(-1);
+  }
+  .element4 {
+    right: 5%;
+    top: 5%;
+    transform: scale(1.2);
+    filter: blur(30px);
+  }
+  .element5 {
+    right: -3%;
+    bottom: -3%;
+    transform: scale(1);
+    transform: rotate(-120deg);
+  }
+  &.quizzElements {
+    .element {
+      background-image: url("../public/img/quizz.png");
+      background-size: contain;
+    }
+  }
+  &.gamesElements {
+    .element {
+      background-image: url("../public/img/joystick.png");
+      background-size: contain;
+      transform: scale(2);
+      top: 10%;
+    }
+    .element5 {
+      right: -3%;
+      bottom: -3%;
+      transform: scale(2);
+      transform: rotate(0);
+      top: unset;
+    }
+  }
+}
+
+.heading {
+  margin-bottom: 4rem;
+  color: #474646;
+  font-size: 22px;
+  letter-spacing: -0.32px;
+  @media (min-width: 992px) {
+    font-size: 32px;
+  }
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  button,
+  p {
+    background: linear-gradient(136deg, #70ffd4 0.01%, #04deaa 100%);
+    box-shadow: 0px 25px 41px -14px rgba(4, 222, 170, 0.38);
+  }
+}
+
+:global(html) {
+  &[dir="rtl"] {
+    .coloring {
+      &:before {
+        right: unset !important;
+        left: 5% !important;
+      }
+    }
+  }
+}

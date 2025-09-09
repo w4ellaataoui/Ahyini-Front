@@ -1,0 +1,36 @@
+.list {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px 30px;
+
+    &.noDecoration {
+
+        &::before {
+            content: none;
+        }
+
+        &::after {
+            content: none;
+        }
+    }
+}
+
+:global(html) {
+    &[dir="rtl"] {
+        .list {
+            &::after {
+                right: calc(100% - 85px);
+                left: auto;
+
+            }
+
+            &::before {
+                left: auto;
+                right: 0;
+
+            }
+        }
+    }
+}

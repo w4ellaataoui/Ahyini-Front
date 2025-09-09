@@ -1,0 +1,40 @@
+{
+    "heading": "لائحة التلاميذ",
+    "addStudent": "أضف تلميذ",
+    "deleteStudent": "حذف تلميذ",
+    "updateStudent": "تحديث تلميذ",
+    "addStudentForm": {
+        "firstname": "الإسم",
+        "lastname": "اللقب",
+        "username": "إسم مستخدم",
+        "birthdate": "تاريخ الميلاد",
+        "gender": "الجنس",
+        "boy": "ولد",
+        "girl": "بنت"
+    },
+    "studentInfos": "بيانات التلميذ",
+    "studentDetailsModal": {
+        "fullname": "الإسم",
+        "username": "إسم مستخدم",
+        "birthdate": "تاريخ الميلاد",
+        "gender": "الجنس",
+        "createdAt": "تاريخ إنشاء حساب",
+        "updatedAt": "اخر تحديث"
+    },
+    "actions": "إجراءات",
+    "confirmDeleteStudent": "؟ تأكيد  حذف هذا الطالب",
+    "groupedActions": "إجراءات جماعية",
+    "delete": "حذف",
+    "print": "طباعة",
+    "export": "تصدير",
+    "gameName": "اسم اللعبة",
+    "averageScore": "متوسط  النقاط",
+    "totalTime": "مجموع الوقت",
+    "categories": "الفئات",
+    "exportedSuccessfully": "تم التصدير بنجاح",
+    "printedSuccessfully": "تمت الطباعة  بنجاح",
+    "deletedSuccessfully": "تم الحذف بنجاح",
+    "coloring": "تلوين",
+    "quiz": "إختبارات",
+    "developpementDurable": "ألعاب التنمية المستدامة"
+}

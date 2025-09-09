@@ -1,0 +1,25 @@
+.container {
+    padding: 25px 10px;
+    margin-right: auto;
+    margin-left: auto;
+
+    //mobile
+    @media (min-width: 768px) {
+        width: 750px;
+    }
+
+    //tablet
+    @media (min-width: 992px) {
+        width: 970px;
+    }
+
+    @media (min-width: 1200px) {
+        width: 1140px;
+    }
+
+    @media (min-width: 1450px) {
+        // width: 1320px;
+        width: 80%;
+
+    }
+}

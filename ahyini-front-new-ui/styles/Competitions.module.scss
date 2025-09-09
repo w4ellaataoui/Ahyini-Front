@@ -1,0 +1,72 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+
+  > h1 {
+    margin: 0 auto;
+  }
+
+  #loadMore {
+    width: clamp(150px, 25%, 25%);
+  }
+
+  &:before {
+    content: "";
+    width: 260px;
+    height: 450px;
+    position: absolute;
+    background: url("../public/img/doodle.png") center no-repeat;
+    background-size: contain;
+    top: 10%;
+    left: 0%;
+    z-index: 0;
+    filter: blur(20px);
+  }
+
+  .noData {
+    font-size: 1.6rem;
+    color: var(--lightred);
+  }
+
+  @media (max-width: 1024px) {
+    &:before {
+      left: 77%;
+      top: 93%;
+      height: 240px;
+    }
+
+    &::after {
+      content: none;
+    }
+  }
+
+  @media (max-width: 930px) {
+    &:before {
+      content: none;
+    }
+  }
+
+  &--empty {
+    @extend .wrapper;
+
+    &:before {
+      content: none;
+    }
+  }
+}
+
+:global(html) {
+  &[dir="rtl"] {
+    @media (max-width: 1024px) {
+      .wrapper {
+        &:before {
+          top: 90%;
+          right: 70%;
+          height: 270px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,270 @@
+.react-quiz-container {
+  margin: 20px;
+  width: 500px;
+  text-align: center;
+
+  //quiz title (hidden)
+  .quizTitle {
+    display: none;
+  }
+
+  .questionsCount {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--turquoise);
+  }
+
+  .quiz-synopsis {
+    margin: 50px 0px 25px 0;
+    font-size: 1.2rem;
+
+  }
+
+  .tag-container {
+    //hide tags
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    width: 90%;
+  }
+}
+
+.react-quiz-container .startQuizWrapper {
+  margin-top: 10px;
+}
+
+.react-quiz-container .btn {
+  margin-bottom: 0;
+  font-weight: 600;
+  text-align: center;
+  padding: 11px 12px;
+  vertical-align: middle;
+  touch-action: manipulation;
+  cursor: pointer;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.react-quiz-container .questionWrapper {
+  padding: 20px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+}
+
+.react-quiz-container .questionWrapper {
+  .questionIndex {
+    text-align: right;
+    margin: 10px 0;
+    font-size: 1.5rem;
+  }
+
+  .questionContent {
+    margin: 20px 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+}
+
+html[lang=ar] {
+  .react-quiz-container {
+    .questionWrapper {
+      .questionIndex {
+        text-align: left;
+      }
+    }
+
+  }
+
+}
+
+.react-quiz-container .questionWrapper .btn {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #e8e8e8;
+  font-size: 15px;
+  display: block;
+  white-space: normal;
+  text-align: unset;
+
+  &.nextQuestionBtn {
+    background: #C04949;
+    min-width: unset;
+    width: auto;
+    padding: 12px 20px;
+
+    &::after {
+      content: none;
+
+    }
+
+    &.disabled {
+      cursor: not-allowed;
+      opacity: 0.7;
+    }
+  }
+
+  &.prevQuestionBtn {
+    background: #C04949;
+    min-width: unset;
+    width: auto;
+    padding: 12px 20px;
+
+    &::after {
+      content: none;
+
+    }
+  }
+}
+
+.react-quiz-container .questionWrapper .btn.correct {
+  background: green;
+  color: white;
+}
+
+.react-quiz-container .questionModal .alert {
+  padding: 20px;
+  margin-bottom: 21px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  color: #fff;
+}
+
+.react-quiz-container .correct {
+  background: green;
+}
+
+
+.react-quiz-container .questionWrapper img {
+  width: 100%;
+}
+
+.react-quiz-container .answerBtn {
+  width: 100%;
+  background: white;
+  color: #858585;
+  font-weight: normal;
+
+  &:hover {
+    filter: none;
+    background: rgba(112, 112, 112, 0.23);
+  }
+
+  &::after {
+    content: none;
+  }
+
+  &.incorrect {
+    background: #C04949;
+    color: white
+  }
+
+}
+
+.react-quiz-container .selected {
+  background: var(--cyan) !important;
+  color: white;
+}
+
+.react-quiz-container .startQuizWrapper .startQuizBtn {
+  font-size: 15px;
+  line-height: 1.35135;
+  border: none;
+}
+
+.react-quiz-container .result-answer-wrapper {
+  margin-bottom: 20px;
+  border: 1px solid #e8e8e8;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.react-quiz-container .result-answer-wrapper h3 {
+  background-color: #fafafa;
+  ;
+  opacity: 0.8;
+  color: rgba(0, 0, 0, 0.9);
+  margin: 0px;
+  padding: 10px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.react-quiz-container .result-answer-wrapper .explanation {
+  padding: 20px;
+  margin: 0px 20px 20px 20px;
+  border: 1px solid #e8e8e8;
+}
+
+.react-quiz-container .result-answer-wrapper .tag-container {
+  margin: 20px;
+
+}
+
+.react-quiz-container .result-answer {
+  padding: 0px 20px;
+}
+
+
+
+.react-quiz-container .quiz-result-filter {
+  overflow: hidden;
+  width: 120px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  background-color: #fefefe;
+  margin-bottom: 10px;
+  border: 1px solid #e8e8e8;
+}
+
+.react-quiz-container .quiz-result-filter select {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  padding: 5px;
+  width: 100%;
+  border: 1px solid #ffffff;
+}
+
+.react-quiz-container .tag-container {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.react-quiz-container .selection-tag,
+.react-quiz-container .number-of-selection {
+  padding: 7px;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+.react-quiz-container .number-of-selection {
+  background: #673AB7;
+  margin-left: 5px;
+}
+
+.react-quiz-container .selection-tag.single {
+  background: #3F51B5;
+}
+
+.react-quiz-container .selection-tag.multiple {
+  background: #FF9800;
+}
+
+.react-quiz-container .selection-tag.segment {
+  background: #3db4b9;
+  margin-left: 5px;
+}
+
+.react-quiz-container .questionBtnContainer {
+  display: flex;
+  justify-content: space-between;
+}

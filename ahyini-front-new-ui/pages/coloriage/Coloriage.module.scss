@@ -1,0 +1,18 @@
+.wrapper {
+  padding: 10rem 0;
+  @media (max-width: 991px) {
+    padding: 4rem;
+  }
+  .card {
+    border-radius: 60px;
+    border: 1px solid rgba(255, 255, 255, 0.88);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.45) 0%,
+        rgba(255, 255, 255, 0.34) 99.99%,
+        rgba(255, 255, 255, 0.23) 100%
+      ),
+      rgba(185, 253, 230, 0);
+    backdrop-filter: blur(11.5px);
+  }
+}

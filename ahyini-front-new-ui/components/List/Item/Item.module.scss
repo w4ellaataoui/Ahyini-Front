@@ -1,0 +1,314 @@
+.item {
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    line-height: 1.2;
+    cursor: pointer;
+
+    .thumbnail {
+        position: relative;
+        height: 100%;
+        filter: drop-shadow(0px 30px 30px rgba(22, 213, 194, 0.11));
+
+        img {
+            transition: all 0.2s ease-in-out;
+
+        }
+
+        >span {
+            border-radius: 10px;
+        }
+
+    }
+
+    .cartoonName {
+        height: 45px;
+        margin: 10px 0;
+        color: var(--green);
+        font-size: 1.6rem;
+        font-weight: 600;
+    }
+
+    .Quizinfos {
+        margin-top: 20px;
+        max-width: 200px;
+
+        .name {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        .description {
+            font-size: 1.4rem;
+
+        }
+    }
+
+
+
+    &.coloring {
+        position: relative;
+        transition: 0.5s ease-in-out;
+
+        .thumbnail {
+            background: white;
+            position: absolute;
+            border-radius: 50px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            transition: all 0.5s ease-in-out;
+
+            >span {
+                img {
+                    border-radius: 50px;
+
+                }
+            }
+        }
+
+        .coloredImg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            background: white;
+            border-radius: 50px;
+            opacity: 0;
+            z-index: 1;
+            align-items: flex-end;
+            text-align: center;
+            transition: 0.5s ease-in-out;
+
+            >span {
+                border-radius: 50px;
+
+                img {
+                    border-radius: 50px;
+
+                }
+
+            }
+        }
+
+        &:hover {
+            -webkit-box-shadow: none;
+
+            box-shadow: none;
+
+            .thumbnail {
+                -webkit-box-shadow: 0px 2px 5px 0px #84dadc;
+                box-shadow: 0px 2px 5px 0px #84dadc;
+                opacity: 0;
+
+
+            }
+
+            .coloredImg {
+                opacity: 1;
+            }
+
+        }
+    }
+
+    &.quiz {
+        position: relative;
+        width: auto;
+        height: auto;
+        margin: 20px;
+
+        .thumbnail {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            transform: rotate(0deg);
+            transition: transform 0.5s;
+            filter: none;
+
+            >span {
+                border-radius: 50%;
+            }
+
+        }
+
+        &:hover {
+            .thumbnail {
+                transform: rotate(25deg);
+
+            }
+        }
+
+
+
+
+    }
+
+    &.game {
+        position: relative;
+
+        .thumbnail {
+            background: white;
+            border-radius: 50px;
+
+            >span {
+                border-radius: 50px;
+
+            }
+        }
+
+        transition: 0.2s ease-in-out;
+
+        &:hover {
+            opacity: 0.7;
+        }
+    }
+
+}
+
+.video {
+    width: 350px;
+    line-height: 1.2;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s ease-in-out;
+
+    .thumbnail {
+        position: relative;
+        height: 200px;
+
+        span {
+            border-radius: 10px;
+
+        }
+
+        img {
+            border-radius: 10px;
+            transition: all 0.2s ease-in-out;
+        }
+    }
+
+    .videoInfos {
+        margin-top: 10px;
+
+        .name {
+            font-size: 1.6rem;
+            font-weight: 600;
+        }
+
+        .description {
+            min-height: 1.1rem;
+            line-height: 1.1rem;
+            font-size: 1.1rem;
+            min-height: 22px;
+            margin: 5px 0;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.2rem;
+
+            .starsWrapper {
+
+                >span {
+                    margin-right: 2px;
+                }
+            }
+        }
+    }
+
+    .playButton {
+        width: 55px;
+        height: 35px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1);
+        transition: all 0.2s ease-in-out;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+
+    }
+
+    &:hover {
+        .playButton {
+            transform: translate(-50%, -50%) scale(1.2);
+
+        }
+
+        .thumbnail {
+
+            >span {
+                img {
+                    transform: scale(1.2);
+                }
+            }
+
+
+        }
+    }
+
+}
+
+.item,
+.video {
+    .lock {
+        width: 50%;
+        height: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 0;
+        transition: all 0.2s ease-in-out;
+        z-index: 1;
+
+    }
+
+    &.restricted {
+        .thumbnail {
+            //for quiz
+            transform: rotate(0deg) !important;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgb(22, 213, 194, 0.84);
+            border-radius: 8px;
+            opacity: 0;
+            transition: all 0.2s ease-in-out;
+        }
+
+        &:hover {
+            .playButton {
+                display: none;
+            }
+
+            .lock {
+                opacity: 1;
+            }
+
+            &::after {
+                opacity: 1;
+            }
+        }
+    }
+}

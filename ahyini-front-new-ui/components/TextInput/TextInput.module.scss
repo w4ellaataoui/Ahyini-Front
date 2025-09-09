@@ -1,0 +1,33 @@
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+
+  label {
+    color: #707070;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    text-align: initial;
+  }
+
+  input {
+    background-color: transparent;
+    padding: 12px;
+    border: 1px solid #04deaa;
+    border-radius: 15px;
+    outline: none;
+  }
+
+  .error {
+    color: var(--lightred);
+    min-height: 5px;
+    text-align: initial;
+    margin: 5px 0;
+  }
+
+  &.invalid {
+    input {
+      border: 1px solid var(--lightred);
+    }
+  }
+}

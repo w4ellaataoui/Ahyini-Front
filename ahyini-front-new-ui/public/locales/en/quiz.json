@@ -1,0 +1,15 @@
+{
+  "quiz": "quiz",
+  "synopsis": "To start the quiz click on the Start button",
+  "question": "Question",
+  "questions": "Questions",
+  "start": "Start",
+  "all": "All",
+  "correct": "Correct",
+  "incorrect": "Incorrect",
+  "prev": "Previous",
+  "next": "Next",
+  "resultText": "You have completed the quiz! You got <correctIndexLength> correct answers on <questionLength> questions.",
+  "confirmCancel": "Are you sure you want to leave the quiz?",
+  "quizError": "There is a problem with this quiz"
+}

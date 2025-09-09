@@ -1,0 +1,23 @@
+{
+    "parent": "ولي",
+    "foundation": "مؤسسة",
+    "student": "تلميذ",
+    "fullname": "الإسم الكامل",
+    "username": "إسم المستخدم",
+    "name": "الإسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "personalInfos": "البيانات الشخصية",
+    "security": "البيانات السرية",
+    "form": {
+        "firstname": "الإسم",
+        "lastname": "اللقب",
+        "name": "الإسم",
+        "website": "موقع الويب",
+        "address": "العنوان",
+        "oldpassword": "كلمة المرور القديمة",
+        "newpassword": "كلمة المرور الجديدة",
+        "password_confirm": "تأكيد كلمة المرور",
+        "savepassword": "حفظ كلمة المرور"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "heading": "Liste des élèves",
+    "addStudent": "Ajouter un élève",
+    "deleteStudent": "Supprimer un élève",
+    "updateStudent": "Mettre à jour un élève",
+    "addStudentForm": {
+        "firstname": "Prénom",
+        "lastname": "Nom",
+        "username": "Nom d'utilisateur",
+        "birthdate": "Date de naissance",
+        "gender": "Genre",
+        "boy": "Garçon",
+        "girl": "Fille"
+    },
+    "studentInfos": "Informations éléve",
+    "studentDetailsModal": {
+        "fullname": "Nom complet",
+        "username": "Nom d'utilisateur",
+        "birthdate": "Date de naissance",
+        "gender": "Genre",
+        "score": "Score moyen",
+        "playTime": "Temps passé",
+        "createdAt": "Date de création du compte",
+        "updatedAt": "Dernier mise à jour"
+    },
+    "actions": "Actions",
+    "confirmDeleteStudent": "Confirmer la suppression de cet élève?",
+    "groupedActions": "Action groupé",
+    "delete": "Supprimer",
+    "print": "Imprimer",
+    "export": "Exporter",
+    "gameName": "Nom du jeu",
+    "averageScore": "Score Moyen",
+    "totalTime": "Temp passé",
+    "categories": "Catégories",
+    "exportedSuccessfully": "Exporté avec succès",
+    "printedSuccessfully": "Imprimé avec succès",
+    "deletedSuccessfully": "Supprimé avec succès",
+    "coloring": "Coloriage",
+    "quiz": "Quiz",
+    "developpementDurable": "Jeux développment durable"
+}

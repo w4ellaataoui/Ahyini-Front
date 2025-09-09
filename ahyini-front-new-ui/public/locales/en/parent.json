@@ -1,0 +1,42 @@
+{
+  "heading": "List of students",
+  "addStudent": "Add a student",
+  "deleteStudent": "Delete a student",
+  "updateStudent": "Update a student",
+  "addStudentForm": {
+    "firstname": "First name",
+    "lastname": "Last name",
+    "username": "Username",
+    "birthdate": "Date of birth",
+    "gender": "Gender",
+    "boy": "Boy",
+    "girl": "Girl"
+  },
+  "studentInfos": "Student informations",
+  "studentDetailsModal": {
+    "fullname": "Full Name",
+    "username": "Username",
+    "birthdate": "Date of birth",
+    "gender": "Gender",
+    "score": "Average score",
+    "playTime": "Time spent",
+    "createdAt": "Account creation date",
+    "updatedAt": "Last update"
+  },
+  "actions": "Actions",
+  "confirmDeleteStudent": "Confirm deletion of this student?",
+  "groupedActions": "Group action",
+  "delete": "Delete",
+  "print": "Print",
+  "export": "Export",
+  "gameName": "Game name",
+  "averageScore": "Average Score",
+  "totalTime": "Time spent",
+  "categories": "Categories",
+  "exportedSuccessfully": "Exported successfully",
+  "printedSuccessfully": "Printed successfully",
+  "deletedSuccessfully": "Successfully deleted",
+  "coloring": "Coloring",
+  "quiz": "Quiz",
+  "developpementDurable": "Sustainable development games"
+}

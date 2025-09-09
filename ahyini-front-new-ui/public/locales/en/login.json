@@ -1,0 +1,12 @@
+{
+  "account": "My account",
+  "ahyini": "AHYINI",
+  "form": {
+    "username": "Username",
+    "password": "Password",
+    "forgotPassword": "Forgot your password ?",
+    "login": "Login"
+  },
+  "continueWith": "Or continue with",
+  "signup": "Don't have an account? Register"
+}

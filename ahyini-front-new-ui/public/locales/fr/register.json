@@ -1,0 +1,23 @@
+{
+    "heading": "Lancez-vous, c'est gratuit",
+    "acceptPolicyError": "Vou n'avez pas accepter nos conditions et politique de confidentialité",
+    "createdMessage": "Votre compte a été créé avec succès",
+    "form": {
+        "name": "Nom",
+        "firstname": "Prénom",
+        "lastname": "Nom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "password": "Mot de passe (8 caractères minimum)",
+        "password_confirm": "Confirmer le mot de passe",
+        "userType": "Vous êtes un",
+        "parent": "Parent",
+        "foundation": "Établissement",
+        "accept": "Accepter nos conditions et notre",
+        "policy": "politique de confidentialité",
+        "or": "Ou",
+        "facebook": "Inscription avec Facebook",
+        "google": "Inscription avec google",
+        "signin": "Vous avez déjà un compte ? Se connecter"
+    }
+}

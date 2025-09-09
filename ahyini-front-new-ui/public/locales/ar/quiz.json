@@ -1,0 +1,15 @@
+{
+    "quiz": "إختبار",
+    "synopsis": "لبدء الاختبار انقر على زر البدء",
+    "question": "سؤال",
+    "questions": "أسئلة",
+    "start": "إبدأ",
+    "all": "الكل",
+    "correct": "صحيحة",
+    "incorrect": "خاطئة",
+    "prev": "السابق",
+    "next": "الموالي",
+    "resultText": "أسئلة <questionLength> أجوبة صحيحة من <correctIndexLength>  لقد أكملت الإختبار! لقد حصلت على",
+    "confirmCancel": "هل تريد حقًا التخلي عن الاختبار ؟",
+    "quizError": "يوجد مشكل في هذا الاختبار"
+}

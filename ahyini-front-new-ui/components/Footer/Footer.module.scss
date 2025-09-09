@@ -1,0 +1,79 @@
+.footer {
+  min-height: 100px;
+  position: relative;
+  .footerImg {
+    height: auto;
+    width: 100vw;
+    object-fit: contain;
+  }
+
+  .followUs {
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    > p {
+      text-align: center;
+      width: 80%;
+      min-width: max-content;
+      color: #fff;
+      font-size: 3rem;
+      border-radius: 36px;
+      font-weight: bold;
+    }
+    .socials {
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+      gap: 20px;
+      flex-wrap: wrap;
+      .icon {
+        height: 50px;
+        width: 50px;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        position: relative;
+        a {
+          display: inline-block;
+          height: 100%;
+        }
+        &::after {
+          content: "";
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+          transition: all 0.2s ease-in-out;
+        }
+      }
+    }
+
+    .copyright {
+      color: #fff;
+      font-size: 1.4rem;
+    }
+  }
+
+  @media only screen and (max-width: 993px) {
+    .sun {
+      width: clamp(220px, 30%, 300px);
+      &:hover {
+        transform: scale(1.3);
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .followUs {
+      > p {
+        width: 90%;
+      }
+    }
+  }
+}

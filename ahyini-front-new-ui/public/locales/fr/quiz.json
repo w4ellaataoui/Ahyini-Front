@@ -1,0 +1,15 @@
+{
+    "quiz": "quiz",
+    "synopsis": "Pour commencer le quiz cliquer sur le boutton Commencer",
+    "question": "Question",
+    "questions": "Questions",
+    "start": "Commencer",
+    "all": "Tous",
+    "correct": "Correcte",
+    "incorrect": "Incorrecte",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "resultText": "Tu as terminée le quiz! Tu a btenu <correctIndexLength> réponses correctes sur <questionLength> questions.",
+    "confirmCancel": "Voulez-vous vraiment abandonner le quiz?",
+    "quizError": "Il ya un problème avec ce quiz"
+}

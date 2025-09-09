@@ -1,0 +1,589 @@
+:root {
+  --green: #266111;
+  --lightred: #e36a7a;
+  --orange: #ff9a00;
+  --cyan: #16d5c2;
+  --turquoise: #116f64;
+  --text-color: #353839;
+  --yellow: #ffcc00;
+}
+
+//normalization
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+html,
+body {
+  color: var(--text-color);
+  padding: 0;
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+  // background-image: linear-gradient(#f7fdfd, #97dfe1);
+  overflow-x: hidden;
+
+  @media (max-width: 993px) {
+    overflow-x: visible;
+  }
+}
+
+//Arabic language specific styles
+html[lang="ar"] {
+  font-family: "Cairo", sans-serif;
+
+  * {
+    font-family: "Cairo", sans-serif;
+  }
+
+  .Toastify {
+    .Toastify__toast-body {
+      direction: rtl;
+    }
+  }
+
+  .btn {
+    .icon {
+      position: absolute;
+      right: auto;
+      left: 10%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 25px;
+      height: 25px;
+    }
+
+    .arrow {
+      transform: translateY(-50%) rotate(180deg);
+    }
+  }
+}
+
+//responsive font size
+html {
+  font-size: 9px;
+
+  @media (min-width: 1200px) {
+    font-size: 10px;
+  }
+
+  @media (min-width: 2000px) {
+    font-size: 11px;
+  }
+}
+
+//hls player overrides
+.video-js .vjs-big-play-button {
+  border: none !important;
+  background-color: rgb(0, 0, 0, 0.5) !important;
+  width: 70px !important;
+  height: 45px !important;
+  transition: all 0.2s ease-in-out !important;
+
+  &:hover {
+    background-color: #ff0008 !important;
+  }
+}
+
+// the gradient background
+//this div wraps whats under the header and above the footer
+.content {
+  background: linear-gradient(
+    #fff 0%,
+    rgba(119, 227, 216, 0.96) 51.55%,
+    #fff 100%
+  );
+}
+
+.bg-white {
+  background: white;
+}
+//container
+.container {
+  padding: 0px 10px 25px 10px;
+  margin-right: auto;
+  margin-left: auto;
+
+  //mobile
+  @media (min-width: 768px) {
+    width: 750px;
+  }
+
+  //tablet
+  @media (min-width: 992px) {
+    width: 970px;
+  }
+
+  @media (min-width: 1200px) {
+    width: 1140px;
+  }
+}
+
+.heading {
+  position: relative;
+  color: var(--turquoise);
+  text-transform: capitalize;
+  text-align: center;
+  margin: 60px auto;
+  border-radius: 24px;
+  font-size: 3rem;
+  line-height: 1.2;
+  max-width: 365px;
+  min-width: fit-content;
+
+  //tablet
+  @media (max-width: 768px) {
+    margin: 40px auto;
+  }
+
+  &--simple {
+    @extend .heading;
+
+    &::after {
+      content: none;
+    }
+  }
+
+  &--small {
+    @extend .heading;
+    margin: 0;
+    font-size: 1.8rem;
+    padding: 7px 25px;
+    font-weight: normal;
+    max-width: unset;
+
+    &::after {
+      content: none;
+    }
+  }
+
+  &--content {
+    @extend .heading;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .headingIcon {
+      position: relative;
+      width: 110px;
+      height: 110px;
+
+      img {
+        object-fit: contain;
+      }
+    }
+  }
+}
+
+//Dropdown
+.dropdown {
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.dropdown-content {
+  opacity: 0;
+  min-width: max-content;
+  pointer-events: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  top: 10px;
+  border-radius: 9px;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  pointer-events: all;
+}
+
+//Carousel
+.swiper {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.swiper-wrapper {
+  padding: 5px 0;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  position: relative;
+  background-color: white;
+  padding: 25px;
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.16));
+  border-radius: 50%;
+
+  &::after {
+    content: "voir plus" !important;
+    width: 60%;
+    height: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.swiper-button-next {
+  &::after {
+    background: url("../public/img/right-arrow.svg") no-repeat center;
+    background-size: contain;
+    width: 8px;
+  }
+}
+
+.swiper-button-prev {
+  &::after {
+    background: url("../public/img/left-arrow.svg") no-repeat center;
+    background-size: contain;
+    width: 8px;
+  }
+}
+
+.swiper-rtl {
+  .swiper-button-next {
+    &::after {
+      background: url("../public/img/left-arrow.svg") no-repeat center;
+      background-size: contain;
+    }
+  }
+
+  .swiper-button-prev {
+    &::after {
+      background: url("../public/img/right-arrow.svg") no-repeat center;
+      background-size: contain;
+    }
+  }
+}
+
+//always show next/prev buttons
+.swiper-button-lock {
+  display: flex !important;
+}
+
+.dropdown-content {
+  opacity: 0;
+  min-width: max-content;
+  pointer-events: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  top: 10px;
+  border-radius: 9px;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  pointer-events: all;
+}
+
+//Modal
+.ReactModalPortal > * {
+  // When the modal is closed, overlay div has no css class
+  // This selector should be overridden by the `&--after-open` class below
+  opacity: 0;
+}
+
+.ReactModal__Overlay {
+  transition: opacity 0.3s ease-in-out;
+  background: rgba(0, 0, 0, 0.2) !important;
+  display: flex;
+  justify-content: center;
+  padding-top: 30%;
+  overflow-y: scroll;
+  z-index: 99 !important;
+
+  @media (min-width: 992px) {
+    padding-top: 15%;
+  }
+
+  &--after-open {
+    opacity: 1;
+  }
+
+  &--before-close {
+    opacity: 0;
+  }
+}
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  max-width: 750px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 30px 20px rgba(25, 184, 226, 0.1);
+  z-index: 3;
+
+  @media (max-width: 992px) {
+    width: 80%;
+  }
+
+  @media (max-width: 375px) {
+    width: 90%;
+  }
+
+  &--big {
+    @extend .modal;
+    max-width: unset;
+    width: 90%;
+
+    // min-width: max-content; //restore?
+    @media (max-width: 768px) {
+      width: 97%;
+      padding: 0;
+    }
+  }
+}
+
+.ReactModal__Content {
+  height: auto;
+  padding: 30px;
+  padding-top: 10px;
+  max-height: 80vh;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: 20px;
+    padding: 0;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: #d6dee1;
+    border-radius: 20px;
+    border: 6px solid transparent;
+    background-clip: content-box;
+
+    &:hover {
+      background-color: #a8bbbf;
+    }
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d2d2d2;
+    padding: 20px 0;
+    margin: 0 10px 15px 10px;
+
+    .modal-name {
+      font-weight: 600;
+    }
+
+    .close-modal {
+      position: relative;
+      width: 35px;
+      height: 35px;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    &::-webkit-scrollbar {
+      width: 0;
+    }
+  }
+}
+
+//active link class
+.active {
+  color: #257d79 !important;
+}
+
+//button
+
+.btn {
+  display: block;
+  margin: 30px auto;
+  text-align: center;
+  padding: 15px 0px;
+  width: 80%;
+  min-width: 150px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(#fc0 0%, var(--orange) 100%);
+  border-radius: 36px;
+  border: none;
+  box-shadow: 0px 5px 30px rgba(211, 133, 16, 0.25);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+
+  .arrow {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+  }
+
+  .icon {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 25px;
+  }
+
+  &:hover {
+    filter: brightness(110%);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  &--red {
+    @extend .btn;
+    background: #f82f2f;
+    box-shadow: 0px 5px 40px rgba(255, 0, 0, 0.27);
+  }
+
+  &--green {
+    @extend .btn;
+    background: #25927d;
+    box-shadow: 0px 5px 30px rgb(37 146 125 / 43%);
+  }
+
+  @media (max-width: 500px) {
+    font-size: 1.3rem;
+  }
+}
+
+.spinner {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
+
+.noData {
+  text-align: center;
+  font-size: 1.6rem;
+  color: var(--lightred);
+}
+
+.restrictedContent {
+  a {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    color: var(--lightred);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.game-wrapper {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+
+  canvas {
+    width: 100%;
+  }
+}
+
+.pageNotFound {
+  text-align: center;
+  margin: 50px 0;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.notFoundImg {
+  position: relative;
+  width: clamp(270px, 50%, 500px);
+  min-height: 385px;
+  margin: auto;
+}
+
+.tooltip {
+  max-width: fit-content;
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+//this is for lists decoration in the same page
+
+.decoration-1 {
+  > div {
+    &::before {
+      background: url("../public/img/objects.png") center no-repeat !important;
+      background-size: contain !important;
+    }
+  }
+}
+
+.no-padding {
+  padding: 0 !important;
+}
+
+.txt-heading {
+  margin-bottom: 4rem;
+  color: #474646;
+  font-size: 22px;
+  line-height: 12px;
+  letter-spacing: -0.32px;
+  @media (min-width: 992px) {
+    font-size: 32px;
+  }
+}
+
+.card-inner {
+  border-radius: 60px;
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.45) 0%,
+      rgba(255, 255, 255, 0.34) 99.99%,
+      rgba(255, 255, 255, 0.23) 100%
+    ),
+    rgba(185, 253, 230, 0);
+  backdrop-filter: blur(11.5px);
+  padding: 6rem 4rem;
+  @media (min-width: 992px) {
+    padding: 6rem;
+  }
+}
+
+.page-wrapper {
+  padding: 10rem 0;
+  @media (max-width: 991px) {
+    padding: 4rem;
+  }
+}

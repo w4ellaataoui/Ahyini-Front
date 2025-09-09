@@ -1,0 +1,345 @@
+$blue-color: #98d8db;
+$white-color: #fff;
+$border-radius: 12px;
+$border-color: #eaedf1;
+$green-color: #23dab7;
+$purple-color: #8d98f8;
+$orange-color: #fc765a;
+$blue-secondary-color: #16D5C2;
+$font-size: 1.4rem;
+
+.actionBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  .filters {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    .input {
+      >label {
+        height: 18px;
+        line-height: 1;
+        display: block;
+        font-size: 1.4rem;
+        margin: 0 3px 5px 3px;
+        margin-bottom: 5px;
+      }
+
+      >input {
+        width: 280px;
+        height: 60px;
+        border: 1px solid $blue-secondary-color;
+        border-radius: 13px;
+        outline: none;
+        padding: 15px;
+      }
+    }
+
+    .iconBtn {
+      width: 80px;
+      height: 60px;
+      padding: 10px;
+      border: none;
+      margin-top: 18px;
+      border-radius: 17px;
+      background: #aaedff;
+      box-shadow: 0px 3px 6px rgba(171, 247, 249, 0.59);
+      cursor: pointer;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        filter: brightness(110%);
+      }
+
+      &:first-of-type {
+        margin-right: 10px;
+        margin-left: 10px;
+      }
+
+      &.refresh {
+        background: #8aecd9;
+        box-shadow: 0px 3px 6px rgba(138, 236, 217, 0.63);
+      }
+
+
+    }
+
+    .backBtnWrapper {
+      .backBtn {
+        width: 80px;
+        height: 60px;
+        padding: 10px;
+        border: none;
+        margin-top: 18px;
+        border-radius: 17px;
+        cursor: pointer;
+        transition: 0.2s ease-in-out;
+        background: #FF6500;
+        box-shadow: 0px 3px 6px rgba(255, 101, 0, 0.63);
+        margin-right: 30px;
+
+        &:hover {
+          filter: brightness(150%);
+        }
+      }
+    }
+
+  }
+
+  #bulkActionsSelect {
+    margin-bottom: 13px;
+    margin-left: auto;
+  }
+
+  &.hidden {
+    display: none;
+  }
+}
+
+.table {
+  width: 100%;
+  border-top-left-radius: $border-radius;
+  border-collapse: separate;
+  min-width: 768px;
+
+  tr {
+    height: 8rem;
+    font-size: $font-size;
+    font-weight: 400;
+  }
+
+  td {
+    font-size: $font-size;
+    border-bottom: 1px solid $border-color;
+    text-align: center;
+
+    input {
+      accent-color: $blue-color;
+
+    }
+  }
+
+  &.hidden {
+    display: none;
+  }
+}
+
+.thead {
+  background-color: $blue-color;
+  height: 8rem;
+  font-size: $font-size;
+  font-weight: 600;
+  color: $white-color;
+}
+
+.th {
+  font-weight: normal;
+  padding: 0 7px;
+
+
+}
+
+.th:nth-child(1) {
+  border-top-left-radius: $border-radius;
+}
+
+.th:last-child {
+  border-top-right-radius: $border-radius;
+}
+
+
+.actionCell {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 1rem; // Thanks for the info btw Wael ( Can use gap with flex XD )
+}
+
+.actionButton {
+  border: 0;
+  outline: none;
+  height: 4.5rem;
+  width: 4.5rem;
+  border-radius: calc(4.5rem / 2);
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  padding: 0;
+  cursor: pointer;
+
+  svg {
+    flex: 1;
+  }
+
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    filter: brightness(120%);
+  }
+}
+
+.pagination {
+  margin: 2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  font-size: $font-size;
+  display: flex;
+
+  input {
+    height: 4rem;
+    border: 1px solid $blue-secondary-color;
+    border-radius: 3px;
+    font-size: $font-size;
+    padding: 0 1rem;
+    outline: none;
+    max-width: 6rem;
+    text-align: center;
+  }
+
+  button {
+    height: 4rem;
+    width: 4rem;
+    outline: none;
+    background-color: $blue-secondary-color;
+    color: $white-color;
+    border: 0;
+    cursor: pointer;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+
+    &:first-child {
+      border-top-left-radius: 6px;
+      border-bottom-left-radius: 6px;
+    }
+
+    &:last-child {
+      border-top-right-radius: 6px;
+      border-bottom-right-radius: 6px;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+
+  &.hidden {
+    display: none;
+  }
+}
+
+.blue {
+  background-color: $blue-color;
+}
+
+.green {
+  background-color: $green-color;
+}
+
+.purple {
+  background-color: $purple-color;
+}
+
+.orange {
+  background-color: $orange-color;
+}
+
+:global(html) {
+
+  &[dir="rtl"] {
+    .actionBar {
+
+      .filters {
+        .backBtnWrapper {
+          .backBtn {
+            margin-right: 0;
+            margin-left: 30px;
+            transform: rotateY(180deg);
+          }
+        }
+      }
+
+      #bulkActionsSelect {
+        margin-left: unset;
+        margin-right: auto;
+      }
+    }
+
+    .th:last-child {
+      border-top-right-radius: 0;
+      border-top-left-radius: $border-radius;
+    }
+
+    .th:nth-child(1) {
+      border-top-left-radius: 0;
+
+      border-top-right-radius: $border-radius;
+    }
+
+
+
+    .pagination {
+      button {
+        &:first-child {
+          border-top-right-radius: 6px;
+          border-bottom-right-radius: 6px;
+          border-top-left-radius: 0;
+          border-bottom-left-radius: 0;
+        }
+
+        &:last-child {
+          border-top-left-radius: 6px;
+          border-bottom-left-radius: 6px;
+          border-top-right-radius: 0;
+          border-bottom-right-radius: 0;
+        }
+
+
+      }
+
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .actionBar {
+    flex-direction: column;
+
+    .filters {
+      justify-content: center;
+
+      .input {
+        width: 100%;
+
+        input {
+          width: 100%;
+        }
+      }
+    }
+
+  }
+
+}
+
+@media (max-width: 991px) {
+  .actionBar {
+    .filters {
+      .backBtnWrapper {
+        width: 100%;
+      }
+    }
+  }
+}

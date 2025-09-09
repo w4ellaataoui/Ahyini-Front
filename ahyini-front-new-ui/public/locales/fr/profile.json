@@ -1,0 +1,23 @@
+{
+    "parent": "Parent",
+    "foundation": "Etablissement",
+    "student": "Élève",
+    "fullname": "Non complet",
+    "username": "Nom d'utilisateur",
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "personalInfos": "Informations personelles",
+    "security": "Confidentialité",
+    "form": {
+        "firstname": "Prénom",
+        "lastname": "Nom",
+        "name": "Nom",
+        "website": "Site Web",
+        "address": "Adresse",
+        "oldpassword": "Ancien mot de passe",
+        "newpassword": "Nouveau mot de passe",
+        "password_confirm": "Confirmation mot de passe",
+        "savepassword": "Enregistrer Mot De Passe"
+    }
+}

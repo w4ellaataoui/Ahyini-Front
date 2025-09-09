@@ -1,0 +1,23 @@
+{
+  "parent": "Parent",
+  "foundation": "Establishment",
+  "student": "student",
+  "fullname": "Full Name",
+  "username": "Username",
+  "name": "Name",
+  "email": "Email",
+  "phone": "Phone",
+  "personalInfos": "Personal informations",
+  "security": "Privacy",
+  "form": {
+    "firstname": "First name",
+    "lastname": "Last name",
+    "name": "Name",
+    "website": "Website",
+    "address": "Address",
+    "oldpassword": "Old password",
+    "newpassword": "new password",
+    "password_confirm": "Confirm password",
+    "savepassword": "Save password"
+  }
+}

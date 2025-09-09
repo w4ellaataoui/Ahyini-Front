@@ -1,0 +1,102 @@
+.wrapper {
+  position: relative;
+  border-radius: 60px;
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.45) 0%,
+      rgba(255, 255, 255, 0.34) 99.99%,
+      rgba(255, 255, 255, 0.23) 100%
+    ),
+    rgba(185, 253, 230, 0);
+  backdrop-filter: blur(11.5px);
+  h1 {
+    margin: 0 auto;
+    font-size: 3rem;
+    width: clamp(150px, 50%, 200px);
+  }
+
+  .image {
+    position: relative;
+    max-width: 80%;
+    margin: auto;
+    display: block;
+    object-fit: contain;
+    margin: 30px auto 50px auto;
+    border: 2px solid var(--turquoise);
+    border-radius: 10px;
+
+    > span {
+      border-radius: 8px;
+    }
+  }
+
+  .date {
+    padding: 0 20px;
+    color: var(--turquoise);
+    font-size: 1.5rem;
+    margin: 10px 0;
+    font-weight: bold;
+    position: relative;
+  }
+
+  .description {
+    font-size: 1.4rem;
+    padding: 20px;
+    position: relative;
+    line-height: 2;
+    text-indent: 40px;
+  }
+
+  .notFound {
+    color: var(--lightred);
+    text-align: center;
+    font-size: 1.9rem;
+  }
+
+
+  @media (max-width: 1024px) {
+    .date {
+      &::after {
+        top: -228px;
+        right: 83%;
+      }
+    }
+  }
+
+  @media (max-width: 993px) {
+    &::after {
+      content: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .description {
+      width: auto;
+
+      &:after {
+        content: none;
+      }
+    }
+
+    .date {
+      &:after {
+        content: none;
+      }
+    }
+  }
+}
+
+:global(html) {
+  &[dir="rtl"] {
+    .wrapper {
+      .date {
+        @media (max-width: 993px) {
+          &::after {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}

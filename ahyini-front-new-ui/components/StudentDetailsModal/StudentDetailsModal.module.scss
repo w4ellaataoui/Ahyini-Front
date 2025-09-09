@@ -1,0 +1,30 @@
+.details {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.4rem;
+    padding-top: 10px;
+
+    >div {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+
+    }
+
+    .key {
+        display: flex;
+        align-items: center;
+        margin: 5px;
+        color: var(--cyan);
+
+        .icon {
+            margin: 0 5px;
+
+            svg {
+                * {
+                    fill: var(--cyan);
+                }
+            }
+        }
+    }
+}

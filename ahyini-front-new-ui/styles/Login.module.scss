@@ -1,0 +1,190 @@
+.wrapper {
+  width: 50%;
+  margin: auto;
+  padding-top: 40px;
+  position: relative;
+  padding: 6rem 0;
+  @media (min-width: 992px) {
+    padding: 10rem 0;
+  }
+  span {
+    color: #1d838a;
+    font-weight: normal;
+    font-size: 2rem;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+
+  h1 {
+    color: #1d838a;
+    font-size: 6rem;
+    text-align: center;
+  }
+
+  .formAndElements {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    @media (min-width: 992px) {
+      width: clamp(400px, 60%, 600px);
+    }
+    .element {
+      height: 100px;
+      width: 100px;
+      object-fit: contain;
+      position: absolute;
+      background: url("../public/img/doodle.png");
+      background-repeat: no-repeat;
+      z-index: 0;
+      @media (max-width: 991px) {
+        transform: scale(0.6);
+      }
+    }
+    .element1 {
+      left: -50px;
+      top: -50px;
+    }
+
+    .element3 {
+      left: -5%;
+      bottom: 3%;
+      transform: scale(-1);
+    }
+    .element4 {
+      right: 5%;
+      top: 5%;
+      transform: scale(1.2);
+      filter: blur(30px);
+    }
+    .element5 {
+      right: -3%;
+      bottom: -3%;
+      transform: scale(1);
+      transform: rotate(-120deg);
+    }
+  }
+
+  form {
+    padding: 6rem 4rem;
+    margin: 30px auto;
+    border-radius: 60px;
+    border: 1px solid rgba(255, 255, 255, 0.88);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.35) 0%,
+        rgba(255, 255, 255, 0.34) 99.99%,
+        rgba(255, 255, 255, 0.23) 100%
+      ),
+      rgba(185, 253, 230, 0);
+    backdrop-filter: blur(11.5px);
+    > div {
+      width: 100%;
+    }
+    @media (min-width: 992px) {
+      padding: 6rem;
+    }
+    .heading {
+      margin-bottom: 4rem;
+      color: #474646;
+      font-size: 22px;
+      line-height: 12px;
+      letter-spacing: -0.32px;
+      @media (min-width: 992px) {
+        font-size: 32px;
+      }
+    }
+    label {
+      letter-spacing: 1.5px;
+      color: var(--text-color);
+      text-align: inherit;
+    }
+
+    input {
+      background: rgba(4, 222, 170, 0.09);
+      border-radius: 36px;
+      border: none;
+      padding: 15px 10px;
+    }
+
+    .forgetPw {
+      font-weight: bold;
+      font-size: 1.6rem;
+      margin: 20px 0;
+      cursor: pointer;
+      text-align: center;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(136deg, #70ffd4 0.01%, #04deaa 100%);
+      box-shadow: 0px 25px 41px -14px rgba(4, 222, 170, 0.38);
+    }
+  }
+
+  .socialLogin {
+    > p {
+      font-weight: bold;
+      font-size: 1.6rem;
+      margin: 20px;
+      text-align: center;
+    }
+
+    .methods {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+
+      button {
+        width: 40px;
+        height: 38px;
+        position: relative;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+
+        &:disabled {
+          cursor: not-allowed;
+        }
+
+        &:hover {
+          filter: brightness(110%);
+        }
+      }
+
+      > div:last-of-type {
+        scale: 1.1;
+      }
+    }
+  }
+
+  .register {
+    margin: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  @media (max-width: 768px) {
+    width: 80%;
+
+    &::after {
+      content: none;
+    }
+  }
+
+  @media (max-width: 600px) {
+    form {
+      width: auto;
+    }
+  }
+}

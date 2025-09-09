@@ -1,0 +1,34 @@
+.list {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  padding: 0 6%;
+  gap: 40px;
+  &--alternate {
+    @extend .list;
+
+    h2 {
+      max-width: none;
+      width: 100%;
+    }
+
+    > div:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 0;
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    &--alternate {
+      > div:nth-child(even) {
+        flex-direction: column;
+      }
+    }
+  }
+}

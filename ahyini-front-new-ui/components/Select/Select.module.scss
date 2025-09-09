@@ -1,0 +1,18 @@
+.selectWrapper {
+    display: flex;
+    flex-direction: column;
+
+    label {
+        color: #707070;
+        font-size: 1.4rem;
+        margin-bottom: 3px;
+        text-align: initial;
+    }
+
+
+    .error {
+        color: var(--lightred);
+        min-height: 15px;
+        text-align: initial;
+    }
+}

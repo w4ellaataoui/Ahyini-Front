@@ -1,0 +1,172 @@
+.container {
+  position: relative;
+  .content {
+    position: relative;
+    z-index: 1;
+  }
+  &:before {
+    position: absolute;
+    z-index: 0;
+    left: 0;
+    top: -30%;
+    content: "";
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    background: url("../../public/img/hand.png") center no-repeat;
+    background-size: contain;
+    @media (max-width: 991px) {
+      display: none;
+    }
+  }
+  &:after {
+    position: absolute;
+    right: -7%;
+    top: -30%;
+    content: "";
+    width: 600px;
+    height: 600px;
+    position: absolute;
+    background: url("../../public/img/floatingperson.png") center no-repeat;
+    background-size: contain;
+    z-index: 0;
+    @media (max-width: 991px) {
+      display: none;
+    }
+  }
+}
+.contactUs {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+
+  form {
+    width: 50%;
+
+    > div {
+      width: 100%;
+      input {
+        height: 50px;
+      }
+    }
+
+    #name {
+      display: flex;
+      justify-content: space-between;
+
+      > div {
+        width: 49%;
+      }
+    }
+
+    .content {
+      label {
+        display: inline-block;
+        color: #707070;
+        font-size: 1.4rem;
+        margin-bottom: 3px;
+      }
+
+      textarea {
+        background-color: transparent;
+        border: 1px solid #04deaa;
+        width: 100%;
+        padding: 10px;
+        border-radius: 15px;
+        outline: none;
+      }
+
+      .error {
+        color: var(--lightred);
+        min-height: 15px;
+      }
+
+      &.invalid {
+        textarea {
+          border: 1px solid var(--lightred);
+        }
+      }
+    }
+  }
+
+  .map {
+    iframe {
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+      border: none;
+    }
+  }
+
+  .map {
+    width: 45%;
+  }
+}
+
+#submitBtn {
+  width: 100%;
+  margin: 0;
+  margin-top: 10px;
+  background: #04deaa;
+  box-shadow: 0px 25px 41px -14px rgba(4, 222, 170, 0.38);
+}
+
+@media (max-width: 768px) {
+  .contactUs {
+    flex-direction: column-reverse;
+
+    form {
+      width: 100%;
+      padding: 20px;
+    }
+
+    .map {
+      width: 100%;
+      padding: 0 20px;
+      margin-bottom: 20px;
+
+      iframe {
+        min-height: 250px;
+      }
+    }
+
+    &::before {
+      content: none;
+    }
+  }
+
+  #submitBtn {
+    display: inherit;
+  }
+}
+
+@media (max-width: 650px) {
+  .contactUs {
+    form {
+      #name {
+        justify-content: space-between;
+
+        > div {
+          width: 48%;
+        }
+      }
+    }
+  }
+}
+
+:global(html) {
+  &[dir="rtl"] {
+    .container {
+      &:before {
+        left: unset;
+        right: 0;
+        transform: scaleX(-1);
+      }
+      &:after {
+        right: unset;
+        left: -7%;
+        transform: scaleX(-1);
+      }
+    }
+  }
+}

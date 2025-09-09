@@ -1,0 +1,12 @@
+{
+    "account": "Mon compte",
+    "ahyini": "AHYINI",
+    "form": {
+        "username": "Nom d'utilisateur",
+        "password": "Mot de passe",
+        "forgotPassword": "Mot de passe oublié?",
+        "login": "Se connecter"
+    },
+    "continueWith": "Ou continuez avec",
+    "signup": "Vous n'avez pas un compte ? S'inscrire"
+}

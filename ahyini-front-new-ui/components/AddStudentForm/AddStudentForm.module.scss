@@ -1,0 +1,85 @@
+.form {
+    display: flex;
+    flex-direction: column;
+
+    .cancel {
+        max-width: fit-content;
+        background-color: #a9a9a9;
+        display: flex;
+        padding: 5px;
+        border-radius: 50%;
+        margin-left: auto;
+        cursor: pointer;
+        transition: 0.2s ease-in-out;
+
+        .cancelIcon {
+            width: 15px;
+            height: 15px;
+            position: relative;
+        }
+
+        &:hover {
+            opacity: 0.7;
+        }
+
+
+    }
+
+    .twoColumns {
+        display: flex;
+
+        >div {
+            margin: 0 10px;
+            width: 50%;
+
+            input {
+                padding: 20px;
+            }
+        }
+
+        &--lastOf {
+            @extend .twoColumns;
+            width: 95%;
+        }
+    }
+
+    .divider {
+        display: block;
+        border: 1px solid #eaeaea;
+        margin: 20px 10px;
+    }
+}
+
+@media (max-width: 992px) {
+    .form {
+        .twoColumns {
+            flex-direction: column;
+
+            >div {
+                width: auto;
+                margin: 0;
+            }
+
+            &--lastOf {
+                width: auto;
+            }
+
+
+        }
+    }
+
+}
+
+.select {
+    padding: 20px;
+    border: 1px solid var(--cyan);
+    border-radius: 4px;
+    outline: none;
+}
+
+html[lang=ar] {
+    .cancel {
+        margin-left: 0;
+        margin-right: auto;
+    }
+}

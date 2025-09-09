@@ -1,0 +1,23 @@
+{
+  "heading": "Get started, it's free",
+  "acceptPolicyError": "You did not accept our terms and privacy policy",
+  "createdMessage": "Your account has been successfully created",
+  "form": {
+    "name": "Name",
+    "firstname": "First name",
+    "lastname": "Last name",
+    "email": "Email",
+    "phone": "Phone",
+    "password": "Password (8 characters minimum)",
+    "password_confirm": "Confirm password",
+    "userType": "You are",
+    "parent": "Parent",
+    "foundation": "Establishment",
+    "accept": "Accept our terms and our",
+    "policy": "privacy policy",
+    "or": "Or",
+    "facebook": "Registration with Facebook",
+    "google": "Registration with google",
+    "signin": "Already have an account ? Login"
+  }
+}
